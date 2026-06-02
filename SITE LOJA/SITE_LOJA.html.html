@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>NEWMOTOS- ME</title>
+    <style>
+        
+        body 
+        {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+        }
+        
+        
+        .hero 
+        {
+            background-color: #0c038d;
+            color: #1c09eaa7;              
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        .hero h1 
+        {
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: rgb(46, 159, 15);
+        }
+        
+        .hero p 
+        {
+            color: #cccccc;
+            font-size: 20px;
+        }
+
+        
+        .hero_com_imagens 
+        {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 20px;
+        }
+
+    
+        .hero_imagem_esquerda 
+        {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero_imagem_esquerda img 
+        {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+
+
+        .hero_conteudo_central 
+        {
+            flex: 2;
+            text-align: center;
+        }
+
+        .hero_imagem_direita 
+        {
+            flex: 1;
+            text-align: center;
+        }
+
+        .hero_imagem_direita img 
+        {
+            width: 100%;
+            max-width: 250px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        
+        
+        .botao 
+        {
+            background-color: #b10404;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .botao:hover 
+        {
+            background-color: #180797;
+        }
+        
+        .botao_whats 
+        {
+            background-color: #25D366;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            font-weight: bold;
+            font-size: 16px;
+            margin-left: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .botao_whats:hover 
+        {
+            background-color: #1da859;
+        }
+        
+        .servicos 
+        {
+            background-color: #d0e3ff;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .servicos h2 
+        {
+            color: #1a1a1a;
+        }
+        
+        .card 
+        {
+            background-color: white;
+            margin: 20px auto;
+            padding: 25px;
+            width: 60%;
+            max-width: 350px;
+            border-radius: 10px;
+            display: inline-block;
+            vertical-align: top;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            height: 200px;
+        }
+        
+        .card h3 
+        {
+            color: #9b050f;
+        }
+        
+
+        .pecas 
+        {
+            background-color: #abceef;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        
+        .peca_item 
+        {
+            background-color: #fafafa;
+            margin: 15px auto;
+            padding: 20px;
+            width: 60%;
+            max-width: 300px;
+            border-radius: 8px;
+            display: inline-block;
+            border: 1px solid #ddd;
+            height: 250px;
+            vertical-align: top;
+        }
+        
+        .preco 
+        {
+            color: #ff6600;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .preco_antigo 
+        {
+            color: #999;
+            text-decoration: line-through;
+            font-size: 16px;
+        }
+        
+        .depoimentos 
+        {
+            background-color:#abceef;
+            color: rgba(21, 1, 1, 0.763);
+            text-align: center;
+            padding: 50px 20px;
+        }
+        
+        .depoimento 
+        {
+            background-color: #073af5;
+            padding: 25px;
+            margin: 20px auto;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 10px;
+            font-style: italic;
+        }
+        
+       
+        .agendamento 
+        {
+            background-color: #0c038d;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        
+        input, select 
+        {
+            padding: 12px;
+            width: 80%;
+            max-width: 300px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+        
+    
+        .rodape 
+        {
+            background-color:#584ee2;
+            color: #f4f0f0;
+            text-align: center;
+            padding: 30px;
+            font-size: 14px;
+        }
+        
+        .rodape a 
+        {
+            color: #faf7f6;
+            text-decoration: none;
+        }
+        
+        .contato 
+        {
+            background-color: #0c038d;
+            padding: 30px;
+            text-align: center;
+            color: white;
+        }
+        
+        
+        @media (max-width: 600px) 
+        {
+            .hero h1 
+            {
+                font-size: 28px;
+            }
+            
+            .card, .peca-item 
+            {
+                width: 90%;
+            }
+            
+            .botao_whats 
+            {
+                margin-top: 10px;
+                margin-left: 0;
+                display: inline-block;
+            }
+
+            .botao 
+            {
+                margin-bottom: 10px;
+            }
+
+        
+            .hero_imagem_esquerda, .hero_imagem_direita 
+            {
+                display: none;
+            }
+
+            .hero_conteudo_central 
+            {
+                flex: 1;
+            }
+            
+            .card {
+                height: auto;
+            }
+            
+            .peca_item {
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    
+    <div class="hero">
+        <div class="hero_com_imagens">
+            <div class="hero_imagem_esquerda">
+                <img src="img/imagemMoto2.jpg" alt="Moto NewMotos Esquerda">
+            </div>
+
+            <div class="hero_conteudo_central">
+                <h1>NEWMOTOS ME</h1>
+                <p>Mecânica especializada + Peças originais e paralelas</p>
+                <p style="font-size: 16px;">Avenida Segismundo Novais, 400 - Planura - MG | Seg-Sáb: 8h às 18h</p>
+                <a href="#agendar" class="botao">AGENDAR REVISÃO →</a>
+                <a href="https://wa.me/5534999916136" class="botao_whats" target="_blank">FALAR NO WHATSAPP</a>
+            </div>
+
+            
+            <div class="hero_imagem_direita">
+                <img src="img/imagemMoto2.jpg" alt="Moto NewMotos Direita">
+            </div>
+        </div>
+    </div>
+
+    <div class="servicos">
+        <h2>Nossos Serviços</h2>
+        
+        <div class="card">
+            <h3> Revisão Completa</h3>
+            <p>Troca de óleo, filtros, velas, limpeza e regulagem geral.</p>
+            <p><strong>A partir de R$ 70,00</strong></p>
+        </div>
+        
+        <div class="card">
+            <h3> Suspensão e Freios</h3>
+            <p>Troca de pastilhas, fluido, revisão de amortecedores.</p>
+            <p><strong>A partir de R$ 120,00</strong></p>
+        </div>
+        
+        <div class="card">
+            <h3> Injeção Eletrônica</h3>
+            <p> regulagem e limpeza de bicos.</p>
+            <p><strong>A partir de R$ 199,90</strong></p>
+        </div>
+        
+        <div class="card">
+            <h3>Motor e Cilindro</h3>
+            <p>Retífica, troca de anéis, válvulas, comando e corrente.</p>
+            <p><strong>Orçamento gratuito</strong></p>
+        </div>
+    </div>
+
+    <div class="pecas">
+        <h2>Peças em Destaque</h2>
+        <p style="color: #666;"> Retire na loja</p>
+        
+        <div class="peca_item">
+            <h3> Bateria Route XTZ6LS</h3>
+            <p>Para Honda, Yamaha, Suzuki (12V 6Ah)</p>
+            <span class="preco_antigo">R$ 289,00</span>
+            <span class="preco"> R$ 230,00</span>
+            <p><small>Em até 3x sem juros</small></p>
+            <a href="https://wa.me/5534999916136" class="botao_whats" style="padding: 8px 20px; font-size: 14px;"> Comprar</a>
+        </div>
+        
+        <div class="peca_item">
+            <h3> Kit Transmissão</h3>
+            <p>Corrente + coroa + pinhão (mais vendido)</p>
+            <span class="preco_antigo">R$ 199,00</span>
+            <span class="preco"> R$ 140,90</span>
+            <p><small>Instalação grátis</small></p>
+            <a href="https://wa.me/5534999916136" class="botao_whats" style="padding: 8px 20px; font-size: 14px;"> Comprar</a>
+        </div>
+        
+        <div class="peca_item">
+            <h3> Óleo Motul 5100 10W40</h3>
+            <p>Semi-sintético 1 litro (para motos até 250cc)</p>
+            <span class="preco_antigo">R$ 59,90</span>
+            <span class="preco"> R$ 50,90</span>
+            <p><small>Leve 3 e ganhe o filtro</small></p>
+            <a href="https://wa.me/5534999916136" class="botao_whats" style="padding: 8px 20px; font-size: 14px;"> Comprar</a>
+        </div>
+    </div>
+
+    <div style="background-color: #f5f5f5; text-align: center; padding: 50px 20px;">
+        <h2> Por que escolher a Oficina Newmotos?</h2>
+        
+        <div style="display: inline-block; width: 250px; margin: 20px;">
+            <h3> 10+ anos</h3>
+            <p>De experiência no mercado</p>
+        </div>
+        <div style="display: inline-block; width: 250px; margin: 20px;">
+            <h3> Garantia</h3>
+            <p>3 meses em todos serviços</p>
+        </div>
+        <div style="display: inline-block; width: 250px; margin: 20px;">
+            <h3> Parcelamos</h3>
+            <p>Em até 6x sem juros</p>
+        </div>
+    </div>
+
+    <div class="depoimentos">
+        <h2> O que nossos clientes falam</h2>
+        
+        <div class="depoimento">
+            <p>"Minha Factor 150 estava fazendo barulho no motor. O Newton resolveu em 2 dias e ainda trocou a relação com desconto. Recomendo demais!"</p>
+            <strong>- Carlos Silva (entregador)</strong>
+            <p>⭐ ⭐ ⭐ ⭐ ⭐</p>
+        </div>
+        
+        <div class="depoimento">
+            <p>"Serviço e atendimento excelentes!"</p>
+            <strong>- Mariana Oliveira</strong>
+            <p>⭐ ⭐ ⭐ ⭐ ⭐</p>
+        </div>
+        
+        <div class="depoimento">
+            <p>"Serviço honesto e peças originais. Meu marido confia só no Newton pra fazer revisão da moto dele."</p>
+            <strong>- Patrícia Lima</strong>
+            <p>⭐ ⭐ ⭐ ⭐ ⭐</p>
+        </div>
+    </div>
+
+
+    <div id="agendar" class="agendamento">
+        <h2> Agende sua revisão agora</h2>
+        <p>Preencha os dados e entraremos em contato em até 15min</p>
+        
+        <form action="#">
+            <input type="text" placeholder="Seu nome" required><br>
+            <input type="tel" placeholder="WhatsApp com DDD" required><br>
+            <input type="email" placeholder="Seu e-mail (opcional)"><br>
+            <select>
+                <option>Escolha o serviço</option>
+                <option>Revisão completa</option>
+                <option>Suspensão e freios</option>
+                <option>Injeção eletrônica</option>
+                <option>Motor e cilindro</option>
+                <option>Compra de peças</option>
+            </select><br>
+            <select>
+                <option>Modelo da moto</option>
+                <option>Honda</option>
+                <option>Yamaha</option>
+                <option>Suzuki</option>
+                <option>Kawasaki</option>
+                <option>Outra</option>
+            </select><br>
+            <button class="botao" style="border: none; cursor: pointer;">SOLICITAR ORÇAMENTO →</button>
+        </form>
+        
+        <p style="font-size: 12px; margin-top: 20px;"> Retornamos em até 15 minutos no seu WhatsApp</p>
+    </div>
+
+    <div class="contato">
+        <h3> Onde estamos</h3>
+        <p>Avenida Segismundo Novais, 400 - Planura - MG</p>
+        <p> (34) 99991-6136 |  newmotosplanura@hotmail.com</p>
+        <p> Segunda a Sexta: 8h às 18h | Sábado: 8h às 12h</p>
+        <p>
+            <a href="https://wa.me/5534999916136" class="botao_whats" style="margin-top: 10px;">CHAMAR NO WHATSAPP</a>
+        </p>
+    </div>
+
+
+    <div class="rodape">
+        <p>© 2026 NewMotos ME - Mecânica e Peças para Motos</p>
+        <p>
+            <a href="#">Política de Privacidade</a> | 
+            <a href="#">Garantia</a> | 
+            <a href="#">Trocas e Devoluções</a>
+        </p>
+        <p style="font-size: 12px;">CNPJ: 02.410.198/0001-07</p>
+    </div>
+
+</body>
+</html>
